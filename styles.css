@@ -11,6 +11,14 @@ body {
   text-align: center;
 }
 
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  color: purple;
+}
+
 form input {
   margin-top: 0.15em;
 }
@@ -45,6 +53,19 @@ ul li {
 
 #skills {
   font-style: italic;
+}
+
+#submit {
+  border: none;
+  border-radius: 8px;
+  background-color: rgb(164, 164, 224);
+  padding: 0.75em;
+  cursor: pointer;
+}
+
+#submit:hover {
+  background-color: rgb(194, 122, 194);
+  cursor: pointer;
 }
 
 #textarea {
