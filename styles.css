@@ -1,10 +1,70 @@
-/* html,
 body {
   margin: 0;
+  padding: 2em;
+  width: 1000px;
+  font-family: "Roboto", sans-serif;
+  color: #222;
+  background: #f7f5f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+form input {
+  margin-top: 0.15em;
+}
+
+form textarea {
+  margin-top: 0.15em;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
   padding: 0;
-} */
+}
+
+ul li {
+  padding: 0.15em 0;
+}
+
+.main {
+  margin: 0;
+  padding: 0;
+}
+
+.main section {
+  width: 800px;
+}
 
 .sasha {
   border-radius: 25px;
   width: 200px;
+}
+
+#skills {
+  font-style: italic;
+}
+
+#textarea {
+  width: 90%;
+}
+
+@media (max-width: 1024px) {
+  body {
+    width: 600px;
+  }
+  .main section {
+    width: 400px;
+  }
+}
+
+@media (max-width: 375px) {
+  body {
+    width: 300px;
+  }
+  .main section {
+    width: 220px;
+  }
 }
