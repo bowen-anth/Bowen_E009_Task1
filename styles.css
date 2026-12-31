@@ -1,15 +1,18 @@
-body {
-  margin: 0;
-  padding: 2em;
-  width: 1000px;
-  font-family: "Roboto", sans-serif;
-  font-size: 1rem;
-  color: #222;
-  background: #f7f5f0;
+html {
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
+}
+
+body {
+  margin: 0;
+  padding: 2em;
+  max-width: 600px;
+  font-family: "Roboto", sans-serif;
+  font-size: 1rem;
+  color: #222;
+  background: #f7f5f0;
 }
 
 a {
@@ -43,10 +46,6 @@ ul li {
   padding: 0;
 }
 
-.main section {
-  width: 800px;
-}
-
 .sasha {
   border-radius: 25px;
   width: 200px;
@@ -75,18 +74,15 @@ ul li {
 
 @media (max-width: 1024px) {
   body {
-    width: 600px;
-  }
-  .main section {
-    width: 400px;
+    padding: 2em;
+    width: 70%;
   }
 }
 
 @media (max-width: 375px) {
   body {
     width: 300px;
-  }
-  .main section {
-    width: 220px;
+    padding: 0.25em;
+    margin: 0.25em;
   }
 }
