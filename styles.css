@@ -3,6 +3,7 @@ body {
   padding: 2em;
   width: 1000px;
   font-family: "Roboto", sans-serif;
+  font-size: 1rem;
   color: #222;
   background: #f7f5f0;
   display: flex;
